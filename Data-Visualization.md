@@ -1,6 +1,6 @@
-Welcome to the Data Visualization wiki! 
+## Welcome to the Data Visualization wiki! 
 
-![](./Matplotlib-Animations/celluloid_minimal.gif)
+![](https://github.com/pierpaolo28/Data-Visualization/blob/master/Matplotlib-Animations/Gaussian/gauss.gif)
 
 In this wiki page, you can find some examples of the plethora of Data Visualization techniques which are commonly used for Data Science and Machine Learning tasks. Some additional examples are available on my website at [this link.](https://pierpaolo28.github.io/Projects/project9.html)
 
