@@ -1,5 +1,7 @@
 Welcome to the Data Visualization wiki! 
 
+![](./Matplotlib-Animations/celluloid_minimal.gif)
+
 In this wiki page, you can find some examples of the plethora of Data Visualization techniques which are commonly used for Data Science and Machine Learning tasks. Some additional examples are available on my website at [this link.](https://pierpaolo28.github.io/Projects/project9.html)
 
 > The greatest value of a picture is when it forces us to notice what we never expected to see. -- John W. Tukey.
